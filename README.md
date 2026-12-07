@@ -1,5 +1,10 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F4C81,100:4F46E5&height=200&section=header&text=Md.%20Morshed%20Milton&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Final-Year%20CSE%20%40%20AIUB%20%E2%80%A2%20Software%20Engineering%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Applied%20ML&descAlignY=57&descSize=16" alt="Md. Morshed Milton banner" />
+  <a href="https://github.com/morshedmilton">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/morshedmilton/morshedmilton/main/dark_mode.svg">
+      <img alt="Md. Morshed Milton ASCII Profile Card" src="https://raw.githubusercontent.com/morshedmilton/morshedmilton/main/light_mode.svg" width="100%">
+    </picture>
+  </a>
 </div>
 
 <div align="center">
