@@ -1,5 +1,5 @@
 <div align="center">
-  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F4C81,100:4F46E5&height=200&section=header&text=Md.%20Morshed%20Milton&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Final-Year%20CSE%20%40%20AIUB%20%E2%80%A2%20Full-Stack%2C%20Backend%2C%20SQA%20%26%20Applied%20ML&descAlignY=57&descSize=16" alt="Md. Morshed Milton banner" />
+  <img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0F4C81,100:4F46E5&height=200&section=header&text=Md.%20Morshed%20Milton&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Final-Year%20CSE%20%40%20AIUB%20%E2%80%A2%20Software%20Engineering%20%E2%80%A2%20Full-Stack%20%E2%80%A2%20Applied%20ML&descAlignY=57&descSize=16" alt="Md. Morshed Milton banner" />
 </div>
 
 <div align="center">
