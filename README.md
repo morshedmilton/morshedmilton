@@ -15,7 +15,7 @@
 
 <div align="center">
   <a href="https://www.morshedmilton.me"><img src="https://img.shields.io/badge/Portfolio-0F4C81?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" /></a>
-  <a href="https://web-orcin-nine-55.vercel.app/"><img src="https://img.shields.io/badge/Quantum%20Software%20Labs-10B981?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Quantum Software Labs" /></a>
+  <a href="https://quantumsoftwarelabs.dev/"><img src="https://img.shields.io/badge/Quantum%20Software%20Labs-10B981?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Quantum Software Labs" /></a>
   <a href="https://www.linkedin.com/in/md-morshed-milton/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:morshed567.mm@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
 </div>
@@ -26,7 +26,7 @@
 
 - 🎓 Final-year **B.Sc. in Computer Science & Engineering** student at **AIUB** (Software Engineering major, CGPA **3.58/4.00**, **Dean's List Award**, 145/148 credits).
 - 💻 Building full-stack web apps, clean REST APIs, relational data layers, and automated test suites across **C# / ASP.NET Core**, **TypeScript / Next.js**, **Python**, and **SQL** (`PostgreSQL`, `SQL Server`, `MySQL`, `Oracle`).
-- 🚀 Co-Founder at **[Quantum Software Labs](https://web-orcin-nine-55.vercel.app/)**, an engineer-led software studio showcasing production web platforms and systems engineering work.
+- 🚀 Co-Founder at **[Quantum Software Labs](https://quantumsoftwarelabs.dev/)**, an engineer-led software studio building web apps, AI automation, high-speed backends, networking, and QA.
 - 📄 **First Author** of *Cost-Aware Fraud Detection with Calibrated Probabilities Under Chronological Validation*, presented at **4th ICCA 2026** (in processing for **ACM Digital Library**).
 - 🎯 Open to **Software Engineering, Backend, Full-Stack, SQA, Data/ML, or IT Internships** (Spring 2026-2027, Dhaka or Remote).
 
@@ -90,7 +90,7 @@
 
 | Project | Stack | Links & Highlights |
 | --- | --- | --- |
-| **Quantum Software Labs** *(New · Co-Founder)* | Next.js 16 · React 19 · TypeScript · Tailwind v4 · Three.js · GSAP · Drizzle · PostgreSQL · Redis · Rust (Axum) | [**Live Site**](https://web-orcin-nine-55.vercel.app/) · *Private Repo*<br/>Founder-led engineering studio & interactive showcase platform featuring a 6-chapter 3D Quantum Core scroll experience, `Cmd+K` command palette, case records (`/work`), Secure SDLC Trust Center (`/trust`), scoping intake workflow (`/contact`), and a companion Rust (Axum + SQLx + Tokio) telemetry API service. |
+| **Quantum Software Labs** *(New · Co-Founder)* | Next.js 16 · React 19 · TypeScript · Tailwind v4 · Three.js · GSAP · Drizzle · PostgreSQL · Redis · Rust (Axum) | [**Live Site**](https://quantumsoftwarelabs.dev/) · *Private Repo*<br/>Software studio & showcase platform for web apps, AI automation, high-speed backends, networking, and QA featuring a 6-chapter interactive scroll experience, `Cmd+K` command palette, case records (`/work`), Secure SDLC Trust Center (`/trust`), scoping intake workflow (`/contact`), and a companion Rust (Axum + SQLx + Tokio) telemetry API service. |
 | **TicketDesk Pro** *(Support Ticketing & SLA Platform)* | ASP.NET Core 10 · C# · EF Core · PostgreSQL · Redis · SignalR · xUnit · Docker · Next.js 16 | [**Live App**](https://ticketdeskpro-client.vercel.app) · [**Swagger API**](https://ticketdeskpro-api.onrender.com/swagger/index.html) · [**API Repo**](https://github.com/morshedmilton/TicketDeskPro-API) · [**Client Repo**](https://github.com/morshedmilton/TicketDeskPro-Client)<br/>5-layer Clean Architecture REST API with BCrypt + JWT HttpOnly refresh token rotation, RBAC (4 roles, 24 permissions), Redis login rate limiting, 7-state SLA & email background workers, audit logging, and 77 automated unit & integration tests (`dotnet test / xUnit`) with GitHub Actions CI/CD. |
 | **DineSpace** *(Contactless Dining System · Team Project)* | Next.js · React · TypeScript · Tailwind CSS · Axios · Socket.IO · Zod | [**Live App**](https://dinespace.mu-bin.dev) · [**GitHub**](https://github.com/morshedmilton/DineSpace_Frontend)<br/>Full-stack restaurant ordering frontend integrating REST APIs with customer and owner modules for menus, cart, checkout, table booking, wallet, Zod validation, JWT route protection, and live Socket.IO order tracking. |
 | **TourneyHub & Systems Utilities** *(Web MVC & Open-Source Windows Tools)* | PHP · MySQL · C# · WinForms · PowerShell · Python | [**TourneyHub Web**](https://github.com/morshedmilton/WEB_TECHNOLOGIES_TOURNAMENT_MANAGEMENT_SYSTEM_) · [**Tournament Desktop**](https://github.com/morshedmilton/TournamentManagementSystem) · [**Dell G15 Tools**](https://github.com/morshedmilton/dell-g15-displayfix)<br/>Academic MVC web/desktop apps alongside practical Windows telemetry and display/thermal utilities (`tcc-g15`, `mux-switch-duplicate-display`, `wuthering-waves-stutter-fix`). |
@@ -131,7 +131,7 @@
   <a href="https://www.linkedin.com/in/md-morshed-milton/"><img src="https://custom-icon-badges.demolab.com/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="mailto:morshed567.mm@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
   <a href="https://orcid.org/0009-0004-4431-4957"><img src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white" alt="ORCID" /></a>
-  <a href="https://web-orcin-nine-55.vercel.app/"><img src="https://img.shields.io/badge/Quantum%20Software%20Labs-10B981?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Quantum Software Labs" /></a>
+  <a href="https://quantumsoftwarelabs.dev/"><img src="https://img.shields.io/badge/Quantum%20Software%20Labs-10B981?style=for-the-badge&logo=nextdotjs&logoColor=white" alt="Quantum Software Labs" /></a>
 </div>
 
 <br />
